@@ -1,0 +1,13 @@
+Welcome to the whole-tale wiki! This page provides a central location for information about the project and its various components.
+
+__TOC__
+
+= Project organization =
+= Design and architecture =
+= Development =
+== Getting started ==
+== Development Environment ==
+
+The easiest way to get a development environment is through Kacper's [[https://github.com/whole-tale/deploy-dev|deploy-dev]] scripts. This uses a docker swarm. Follow the instructions in the GitHub [[https://github.com/whole-tale/deploy-dev|repository]].
+
+Some of us do development directly. This requires more effort to set up, but it has advantages in terms of debugging because there is no containerization layer. See [[Hints on setting up a local development environment]] for some information about this.
