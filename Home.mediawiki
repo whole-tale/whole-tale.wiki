@@ -8,6 +8,6 @@ __TOC__
 == Getting started ==
 == Development Environment ==
 
-The easiest way to get a development environment is through Kacper's [[https://github.com/whole-tale/deploy-dev|deploy-dev]] scripts. This uses a docker swarm. Follow the instructions in the GitHub [[https://github.com/whole-tale/deploy-dev|repository]].
+The easiest way to get a development environment is through Kacper's [[https://github.com/whole-tale/deploy-dev|deploy-dev]] scripts. This uses a docker swarm. Follow the instructions in the GitHub [[https://github.com/whole-tale/deploy-dev|repository]]. Be mindful that there are multiple branches that deploy slightly different versions of the development environment and you may want to switch to another branch after cloning the repository.
 
 Some of us do development directly. This requires more effort to set up, but it has advantages in terms of debugging because there is no containerization layer. See [[Hints on setting up a local development environment]] for some information about this.
